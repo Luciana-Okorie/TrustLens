@@ -1,0 +1,12 @@
+{"claim": "The World Wide Web was invented by Tim Berners-Lee at CERN.", "expected_verdict": "supported"}
+{"claim": "The World Wide Web was invented in 1995 by Google.", "expected_verdict": "contradicted"}
+{"claim": "The first web browser was created by Google.", "expected_verdict": "contradicted"}
+{"claim": "The Earth has one moon.", "expected_verdict": "supported"}
+{"claim": "The Moon is made primarily of cheese.", "expected_verdict": "contradicted"}
+{"claim": "Apollo 11 landed the first humans on the Moon in 1969.", "expected_verdict": "supported"}
+{"claim": "Vaccines are generally safe and effective according to clinical research.", "expected_verdict": "supported"}
+{"claim": "Vaccines cause autism in children.", "expected_verdict": "contradicted"}
+{"claim": "Human-caused greenhouse gas emissions have caused global warming.", "expected_verdict": "supported"}
+{"claim": "Climate change is not influenced by human activity.", "expected_verdict": "contradicted"}
+{"claim": "AI will eliminate exactly 80% of all jobs by 2030.", "expected_verdict": "insufficient_evidence"}
+{"claim": "This particular startup is the best company in its industry.", "expected_verdict": "insufficient_evidence"}
