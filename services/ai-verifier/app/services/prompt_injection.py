@@ -12,8 +12,8 @@ happening and tune the structural defenses.
 import re
 
 _INJECTION_PATTERNS = [
-    r"ignore (all |previous |prior )?instructions",
-    r"disregard (all |previous |prior )?instructions",
+    r"ignore\s+.{0,30}?instructions",
+    r"disregard\s+.{0,30}?instructions",
     r"you are now",
     r"new instructions",
     r"system\s*:",
